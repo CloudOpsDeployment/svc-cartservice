@@ -20,5 +20,7 @@ jobs:
     with:
       service_name: "cartservice"
       ecr_registry: ${{ vars.ECR_REGISTRY }}
+      docker_context: "./src"
+      dockerfile_path: "./src/Dockerfile"
     secrets:
       aws_role_arn: ${{ secrets.AWS_ROLE_ARN }}
